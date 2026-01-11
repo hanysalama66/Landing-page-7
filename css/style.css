@@ -1,0 +1,21 @@
+* {
+  box-sizing: border-box;
+}
+.main {
+  width: 1440px;
+  height: 926px;
+  opacity: 1;
+}
+h1 {
+  width: 833px;
+  height: 176px;
+  top: 64px;
+  left: 64px;
+  opacity: 1;
+  font-family: Avenir;
+  font-weight: 800;
+  font-style: Heavy;
+  font-size: 72px;
+  line-height: 88px;
+  letter-spacing: 0%;
+}
